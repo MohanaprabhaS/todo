@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main">
+        <h1>My Todo List</h1>
+        <p class="subtitle">Organize your daily tasks easily</p>
+
+        <div class="todo-box">
+
+            <div class="input-area">
+                <input type="text" id="taskInput" placeholder="Enter your task">
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <input type="text" id="searchInput" placeholder="Search tasks..." oninput="displayTasks()">
+
+            <div class="filters">
+                <button onclick="filterTasks('all')">All</button>
+                <button onclick="filterTasks('pending')">Pending</button>
+                <button onclick="filterTasks('completed')">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="taskCount">Total tasks: 0</p>
+
+            <button class="clear" onclick="clearCompleted()">Clear Completed</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
